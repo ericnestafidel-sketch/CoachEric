@@ -623,57 +623,11 @@ footer a { color: var(--white); }
 <li><strong>4-lesson pack (60 min each):</strong> $180</li>
 </ul>
 <div class="card lesson-card">
-<h3>Request a Lesson</h3>
-<p>Fill this out and send it. I'll reply by email to confirm a time.</p>
-<form id="lessonForm" data-form="lesson" method="post" action="#lessons">
-<label for="lesson-parent">Parent/guardian name
-<input id="lesson-parent" name="parent" autocomplete="name" placeholder="Parent/guardian name" required>
-</label>
-<label for="lesson-email">Your email
-<input id="lesson-email" name="email" type="email" autocomplete="email" placeholder="Your email" required>
-</label>
-<label for="lesson-phone">Phone <span class="optional">(optional)</span>
-<input id="lesson-phone" name="phone" type="tel" autocomplete="tel" placeholder="Phone (optional)">
-</label>
-<label for="lesson-player">Player name
-<input id="lesson-player" name="player" autocomplete="off" placeholder="Player name" required>
-</label>
-<label for="lesson-age">Player age
-<input id="lesson-age" name="age" autocomplete="off" placeholder="Player age" required>
-</label>
-<label for="lesson-focus">What should we work on?
-<select id="lesson-focus" name="focus" required>
-<option value="">What should we work on?</option>
-<option>Hitting</option>
-<option>Fielding</option>
-<option>Throwing</option>
-<option>Pitching</option>
-<option>Catching</option>
-<option>General skills</option>
-</select>
-</label>
-<label for="lesson-length">Session length
-<select id="lesson-length" name="length" required>
-<option value="">Session length</option>
-<option>30 minutes</option>
-<option>60 minutes</option>
-</select>
-</label>
-<label for="lesson-times">Preferred days and times
-<input id="lesson-times" name="times" autocomplete="off" placeholder="Preferred days and times" required>
-</label>
-<label for="lesson-notes">Anything else I should know? <span class="optional">(optional)</span>
-<textarea id="lesson-notes" name="notes" rows="3" placeholder="Anything else I should know?"></textarea>
-</label>
-<div class="hp" aria-hidden="true">
-<label for="lesson-leave">Leave this field blank
-<input id="lesson-leave" name="leave_blank" tabindex="-1" autocomplete="off">
-</label>
-</div>
-<button class="btn" type="submit">Send Lesson Request</button>
-</form>
-<p id="lesson-status" class="form-status" role="status" aria-live="polite"></p>
-<p class="note">If the form cannot send from the site, your email app opens with the request filled in, ready to send.</p>
+<h3>Book a Lesson</h3>
+<p>Lessons are based on appointment — pick a time that works for you and I'll confirm it. Sessions are one-on-one or small-group, fit to the player's age and skill level.</p>
+<p><a class="btn" href="https://cal.com/coacheric/skills-assessment" target="_blank" rel="noopener">Book a Skills Assessment — $50 (60 min)</a></p>
+  <p><a class="btn" href="https://cal.com/coacheric/lesson" target="_blank" rel="noopener">Book a Lesson — $30 (30 min)</a></p>
+<p class="note">Questions before booking? Email <a href="mailto:coachericllc@gmail.com">coachericllc@gmail.com</a>.</p>
 </div>
 </div>
 </section>
@@ -918,7 +872,6 @@ footer a { color: var(--white); }
     }
   }
 
-  document.getElementById("lessonForm").addEventListener("submit", onSubmit);
   document.getElementById("contactForm").addEventListener("submit", onSubmit);
 })();
 </script>
